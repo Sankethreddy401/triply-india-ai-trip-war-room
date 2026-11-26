@@ -1,0 +1,1103 @@
+[
+  {
+    "destination": "Hyderabad, India",
+    "name": "Charminar Heritage Walk",
+    "category": "sightseeing",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "20:00"
+    },
+    "coordinates": {
+      "lat": 17.3616,
+      "lng": 78.4747
+    },
+    "rating": 4.8,
+    "description": "Explore the old-city lanes, landmark arches and Laad Bazaar craft streets."
+  },
+  {
+    "destination": "Hyderabad, India",
+    "name": "Deccan Veg Kitchen",
+    "category": "dinner",
+    "pricePerPerson": 350,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 17.385,
+      "lng": 78.4867
+    },
+    "rating": 4.5,
+    "description": "Regional vegetarian thalis with vegan-friendly choices."
+  },
+  {
+    "destination": "Hyderabad, India",
+    "name": "Old City Biryani House",
+    "category": "dinner",
+    "pricePerPerson": 280,
+    "dietaryTags": [
+      "halal"
+    ],
+    "hours": {
+      "open": "12:00",
+      "close": "23:00"
+    },
+    "coordinates": {
+      "lat": 17.361,
+      "lng": 78.475
+    },
+    "rating": 4.6,
+    "description": "A sample local dining listing for Hyderabadi dum biryani fans."
+  },
+  {
+    "destination": "Hyderabad, India",
+    "name": "Golconda Fort Trail",
+    "category": "sightseeing",
+    "pricePerPerson": 50,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "09:00",
+      "close": "17:30"
+    },
+    "coordinates": {
+      "lat": 17.3833,
+      "lng": 78.4011
+    },
+    "rating": 4.8,
+    "description": "Explore the fort ramparts and panoramic views; allow time for the climb."
+  },
+  {
+    "destination": "Hyderabad, India",
+    "name": "Salar Jung Museum",
+    "category": "culture",
+    "pricePerPerson": 50,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "10:00",
+      "close": "17:00"
+    },
+    "coordinates": {
+      "lat": 17.3713,
+      "lng": 78.4804
+    },
+    "rating": 4.7,
+    "description": "A museum stop with a fixed daytime visit window; closed on Fridays."
+  },
+  {
+    "destination": "Hyderabad, India",
+    "name": "Hitech City Garden Hotel",
+    "category": "lodging",
+    "pricePerPerson": 1800,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal"
+    ],
+    "hours": {
+      "open": "00:00",
+      "close": "23:59"
+    },
+    "coordinates": {
+      "lat": 17.4435,
+      "lng": 78.3772
+    },
+    "rating": 4.4,
+    "description": "Illustrative per-person lodging budget near the technology district."
+  },
+  {
+    "destination": "Hyderabad, India",
+    "name": "Old City Heritage Stay",
+    "category": "lodging",
+    "pricePerPerson": 1200,
+    "dietaryTags": [
+      "vegetarian",
+      "halal"
+    ],
+    "hours": {
+      "open": "00:00",
+      "close": "23:59"
+    },
+    "coordinates": {
+      "lat": 17.361,
+      "lng": 78.474
+    },
+    "rating": 4.3,
+    "description": "Illustrative guesthouse budget within reach of the historic center."
+  },
+  {
+    "destination": "Hyderabad, India",
+    "name": "Hussain Sagar Lakeside Loop",
+    "category": "activity",
+    "pricePerPerson": 100,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "21:00"
+    },
+    "coordinates": {
+      "lat": 17.4239,
+      "lng": 78.4738
+    },
+    "rating": 4.6,
+    "description": "A relaxed lakeside walk with skyline views and evening breezes."
+  },
+  {
+    "destination": "Delhi, India",
+    "name": "India Gate & Kartavya Path Walk",
+    "category": "sightseeing",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "05:00",
+      "close": "23:00"
+    },
+    "coordinates": {
+      "lat": 28.6129,
+      "lng": 77.2295
+    },
+    "rating": 4.8,
+    "description": "Open-air central-Delhi landmark walk; check event access before visiting."
+  },
+  {
+    "destination": "Delhi, India",
+    "name": "Qutub Minar Complex",
+    "category": "culture",
+    "pricePerPerson": 40,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "07:00",
+      "close": "17:00"
+    },
+    "coordinates": {
+      "lat": 28.5245,
+      "lng": 77.1855
+    },
+    "rating": 4.8,
+    "description": "Heritage complex with a defined daytime visiting window."
+  },
+  {
+    "destination": "Delhi, India",
+    "name": "Dilli Veg Thali House",
+    "category": "dinner",
+    "pricePerPerson": 380,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "11:00",
+      "close": "22:30"
+    },
+    "coordinates": {
+      "lat": 28.6328,
+      "lng": 77.2197
+    },
+    "rating": 4.5,
+    "description": "North Indian vegetarian thalis and seasonal sides."
+  },
+  {
+    "destination": "Delhi, India",
+    "name": "Purani Dilli Food Walk",
+    "category": "food",
+    "pricePerPerson": 650,
+    "dietaryTags": [
+      "halal"
+    ],
+    "hours": {
+      "open": "17:00",
+      "close": "21:00"
+    },
+    "coordinates": {
+      "lat": 28.6562,
+      "lng": 77.232
+    },
+    "rating": 4.7,
+    "description": "Guided old-city tasting walk; sample budget for a small-group experience."
+  },
+  {
+    "destination": "Delhi, India",
+    "name": "Lodhi Garden Morning Loop",
+    "category": "activity",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "19:30"
+    },
+    "coordinates": {
+      "lat": 28.5931,
+      "lng": 77.2197
+    },
+    "rating": 4.8,
+    "description": "Green walking route among landscaped gardens and historic tombs."
+  },
+  {
+    "destination": "Jaipur, India",
+    "name": "Hawa Mahal Old City Walk",
+    "category": "sightseeing",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "20:00"
+    },
+    "coordinates": {
+      "lat": 26.9239,
+      "lng": 75.8267
+    },
+    "rating": 4.8,
+    "description": "Pink City photo walk around the Palace of Winds and nearby bazaars."
+  },
+  {
+    "destination": "Jaipur, India",
+    "name": "Amber Fort Visit",
+    "category": "culture",
+    "pricePerPerson": 100,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "08:00",
+      "close": "17:30"
+    },
+    "coordinates": {
+      "lat": 26.9855,
+      "lng": 75.8513
+    },
+    "rating": 4.8,
+    "description": "Hilltop fort visit with courtyards and views over Maota Lake."
+  },
+  {
+    "destination": "Jaipur, India",
+    "name": "Pink City Kitchen",
+    "category": "dinner",
+    "pricePerPerson": 420,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 26.92,
+      "lng": 75.826
+    },
+    "rating": 4.6,
+    "description": "Rajasthani vegetarian plates and millet-based options."
+  },
+  {
+    "destination": "Jaipur, India",
+    "name": "Nahargarh Sunset Point",
+    "category": "activity",
+    "pricePerPerson": 80,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "10:00",
+      "close": "20:00"
+    },
+    "coordinates": {
+      "lat": 26.936,
+      "lng": 75.815
+    },
+    "rating": 4.7,
+    "description": "Evening viewpoint stop over Jaipur; travel time up the hill is extra."
+  },
+  {
+    "destination": "Jaipur, India",
+    "name": "Bapu Bazaar Craft Trail",
+    "category": "shopping",
+    "pricePerPerson": 250,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "10:30",
+      "close": "20:30"
+    },
+    "coordinates": {
+      "lat": 26.9175,
+      "lng": 75.823
+    },
+    "rating": 4.5,
+    "description": "Browse textiles, block prints, juttis and local handicrafts."
+  },
+  {
+    "destination": "Mumbai, India",
+    "name": "Marine Drive Promenade",
+    "category": "sightseeing",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "00:00",
+      "close": "23:59"
+    },
+    "coordinates": {
+      "lat": 18.9432,
+      "lng": 72.8235
+    },
+    "rating": 4.8,
+    "description": "Classic waterfront promenade for a sunset stroll and city views."
+  },
+  {
+    "destination": "Mumbai, India",
+    "name": "Gateway of India Waterfront",
+    "category": "culture",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "07:00",
+      "close": "21:00"
+    },
+    "coordinates": {
+      "lat": 18.922,
+      "lng": 72.8347
+    },
+    "rating": 4.8,
+    "description": "Harbourfront landmark visit; boat rides are not included in this sample price."
+  },
+  {
+    "destination": "Mumbai, India",
+    "name": "Dadar Veg Thali Room",
+    "category": "dinner",
+    "pricePerPerson": 320,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 19.0178,
+      "lng": 72.8478
+    },
+    "rating": 4.5,
+    "description": "Maharashtrian-inspired vegetarian thali and comfort food."
+  },
+  {
+    "destination": "Mumbai, India",
+    "name": "Konkan Coast Kitchen",
+    "category": "dinner",
+    "pricePerPerson": 650,
+    "dietaryTags": [
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "12:00",
+      "close": "23:00"
+    },
+    "coordinates": {
+      "lat": 18.943,
+      "lng": 72.823
+    },
+    "rating": 4.6,
+    "description": "Coastal-inspired seafood and regional plates; ask about preparation details."
+  },
+  {
+    "destination": "Mumbai, India",
+    "name": "Elephanta Caves Day Visit",
+    "category": "activity",
+    "pricePerPerson": 900,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "09:00",
+      "close": "17:30"
+    },
+    "coordinates": {
+      "lat": 18.9633,
+      "lng": 72.9315
+    },
+    "rating": 4.7,
+    "description": "Full-day island outing; sample amount includes an illustrative ferry allowance."
+  },
+  {
+    "destination": "Bengaluru, India",
+    "name": "Lalbagh Botanical Garden",
+    "category": "sightseeing",
+    "pricePerPerson": 50,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "19:00"
+    },
+    "coordinates": {
+      "lat": 12.9507,
+      "lng": 77.5848
+    },
+    "rating": 4.7,
+    "description": "Garden paths, glasshouse lawns and a peaceful morning route."
+  },
+  {
+    "destination": "Bengaluru, India",
+    "name": "Cubbon Park Green Loop",
+    "category": "activity",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "18:00"
+    },
+    "coordinates": {
+      "lat": 12.9763,
+      "lng": 77.5929
+    },
+    "rating": 4.8,
+    "description": "A leafy city-centre walk with shaded paths and open lawns."
+  },
+  {
+    "destination": "Bengaluru, India",
+    "name": "Udupi Upahar",
+    "category": "dinner",
+    "pricePerPerson": 260,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "07:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 12.9716,
+      "lng": 77.5946
+    },
+    "rating": 4.5,
+    "description": "South Indian vegetarian staples including dosa, idli and meals."
+  },
+  {
+    "destination": "Bengaluru, India",
+    "name": "Bengaluru Brew & Bites",
+    "category": "food",
+    "pricePerPerson": 550,
+    "dietaryTags": [
+      "vegetarian",
+      "halal"
+    ],
+    "hours": {
+      "open": "10:00",
+      "close": "22:30"
+    },
+    "coordinates": {
+      "lat": 12.9352,
+      "lng": 77.6245
+    },
+    "rating": 4.4,
+    "description": "Illustrative cafe-hopping budget around the central neighbourhoods."
+  },
+  {
+    "destination": "Bengaluru, India",
+    "name": "Namma Metro Explorer Pass",
+    "category": "transport",
+    "pricePerPerson": 150,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "05:00",
+      "close": "23:00"
+    },
+    "coordinates": {
+      "lat": 12.975,
+      "lng": 77.606
+    },
+    "rating": 4.3,
+    "description": "Sample day budget for city metro hops; verify current fares and service."
+  },
+  {
+    "destination": "Goa, India",
+    "name": "Baga Beach Sunset Walk",
+    "category": "sightseeing",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "05:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 15.5553,
+      "lng": 73.7517
+    },
+    "rating": 4.7,
+    "description": "Beachfront walk and sunset stop; water activities are not included."
+  },
+  {
+    "destination": "Goa, India",
+    "name": "Fontainhas Heritage Quarter",
+    "category": "culture",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "07:00",
+      "close": "19:00"
+    },
+    "coordinates": {
+      "lat": 15.4989,
+      "lng": 73.8278
+    },
+    "rating": 4.8,
+    "description": "Walk the colourful lanes and Portuguese-era architecture of Panaji."
+  },
+  {
+    "destination": "Goa, India",
+    "name": "Konkan Spice Shack",
+    "category": "dinner",
+    "pricePerPerson": 480,
+    "dietaryTags": [
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "11:00",
+      "close": "23:00"
+    },
+    "coordinates": {
+      "lat": 15.555,
+      "lng": 73.751
+    },
+    "rating": 4.6,
+    "description": "Goan coastal flavours; confirm dietary preparation with the restaurant."
+  },
+  {
+    "destination": "Goa, India",
+    "name": "Goan Garden Cafe",
+    "category": "dinner",
+    "pricePerPerson": 390,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "08:00",
+      "close": "21:00"
+    },
+    "coordinates": {
+      "lat": 15.498,
+      "lng": 73.827
+    },
+    "rating": 4.5,
+    "description": "Plant-forward cafe menu with local produce and vegan-friendly plates."
+  },
+  {
+    "destination": "Goa, India",
+    "name": "Dudhsagar Falls Excursion",
+    "category": "activity",
+    "pricePerPerson": 1600,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "16:00"
+    },
+    "coordinates": {
+      "lat": 15.3144,
+      "lng": 74.3143
+    },
+    "rating": 4.8,
+    "description": "Full-day nature excursion; seasonal access and operator rules apply."
+  },
+  {
+    "destination": "Kochi, India",
+    "name": "Fort Kochi Heritage Walk",
+    "category": "sightseeing",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "20:00"
+    },
+    "coordinates": {
+      "lat": 9.9658,
+      "lng": 76.2421
+    },
+    "rating": 4.8,
+    "description": "Explore the waterfront, colonial lanes and iconic Chinese fishing nets."
+  },
+  {
+    "destination": "Kochi, India",
+    "name": "Mattancherry Palace Visit",
+    "category": "culture",
+    "pricePerPerson": 20,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "10:00",
+      "close": "17:00"
+    },
+    "coordinates": {
+      "lat": 9.957,
+      "lng": 76.259
+    },
+    "rating": 4.6,
+    "description": "Museum visit with a limited daytime window; verify weekly closure."
+  },
+  {
+    "destination": "Kochi, India",
+    "name": "Malabar Veg Cafe",
+    "category": "dinner",
+    "pricePerPerson": 300,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "08:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 9.965,
+      "lng": 76.242
+    },
+    "rating": 4.5,
+    "description": "Kerala vegetarian meals, appam and seasonal vegetable curries."
+  },
+  {
+    "destination": "Kochi, India",
+    "name": "Kerala Sadya House",
+    "category": "dinner",
+    "pricePerPerson": 420,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "11:30",
+      "close": "15:30"
+    },
+    "coordinates": {
+      "lat": 9.968,
+      "lng": 76.244
+    },
+    "rating": 4.7,
+    "description": "Traditional plant-based sadya served in a limited lunch window."
+  },
+  {
+    "destination": "Kochi, India",
+    "name": "Backwater Ferry Sampler",
+    "category": "activity",
+    "pricePerPerson": 750,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "08:00",
+      "close": "17:00"
+    },
+    "coordinates": {
+      "lat": 9.9312,
+      "lng": 76.2673
+    },
+    "rating": 4.6,
+    "description": "Illustrative short backwater boat experience near the city."
+  },
+  {
+    "destination": "Varanasi, India",
+    "name": "Dashashwamedh Ghat Walk",
+    "category": "sightseeing",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "05:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 25.3067,
+      "lng": 83.0104
+    },
+    "rating": 4.9,
+    "description": "Riverside ghat walk; keep respectful distance during ceremonies."
+  },
+  {
+    "destination": "Varanasi, India",
+    "name": "Ganga Aarti Viewing Deck",
+    "category": "culture",
+    "pricePerPerson": 100,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "17:00",
+      "close": "19:30"
+    },
+    "coordinates": {
+      "lat": 25.3068,
+      "lng": 83.0105
+    },
+    "rating": 4.9,
+    "description": "Evening ceremony viewing; arrival timing and crowd levels matter."
+  },
+  {
+    "destination": "Varanasi, India",
+    "name": "Kashi Bhojanalaya",
+    "category": "dinner",
+    "pricePerPerson": 250,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "07:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 25.31,
+      "lng": 83.01
+    },
+    "rating": 4.5,
+    "description": "Simple vegetarian North Indian meals close to the old city."
+  },
+  {
+    "destination": "Varanasi, India",
+    "name": "Banarasi Street Food Trail",
+    "category": "food",
+    "pricePerPerson": 500,
+    "dietaryTags": [
+      "vegetarian"
+    ],
+    "hours": {
+      "open": "16:00",
+      "close": "21:00"
+    },
+    "coordinates": {
+      "lat": 25.3105,
+      "lng": 83.009
+    },
+    "rating": 4.7,
+    "description": "Sample guided tasting budget for local sweets and savoury snacks."
+  },
+  {
+    "destination": "Varanasi, India",
+    "name": "Sarnath Museum Visit",
+    "category": "culture",
+    "pricePerPerson": 25,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "09:00",
+      "close": "17:00"
+    },
+    "coordinates": {
+      "lat": 25.381,
+      "lng": 83.0228
+    },
+    "rating": 4.7,
+    "description": "Daytime heritage museum stop near the Sarnath archaeological area."
+  },
+  {
+    "destination": "Agra, India",
+    "name": "Taj Mahal Sunrise Visit",
+    "category": "sightseeing",
+    "pricePerPerson": 50,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "18:30"
+    },
+    "coordinates": {
+      "lat": 27.1751,
+      "lng": 78.0421
+    },
+    "rating": 4.9,
+    "description": "Early visit to the marble mausoleum; opening days and ticket rules vary."
+  },
+  {
+    "destination": "Agra, India",
+    "name": "Agra Fort Heritage Trail",
+    "category": "culture",
+    "pricePerPerson": 50,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "18:00"
+    },
+    "coordinates": {
+      "lat": 27.1795,
+      "lng": 78.0211
+    },
+    "rating": 4.8,
+    "description": "Explore the red sandstone fort and its historic courtyards."
+  },
+  {
+    "destination": "Agra, India",
+    "name": "Petha Tasting Lane",
+    "category": "food",
+    "pricePerPerson": 250,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "10:00",
+      "close": "21:00"
+    },
+    "coordinates": {
+      "lat": 27.1767,
+      "lng": 78.0081
+    },
+    "rating": 4.5,
+    "description": "Sample Agra sweets and local snacks from a small tasting budget."
+  },
+  {
+    "destination": "Agra, India",
+    "name": "Mughal Darbar Kitchen",
+    "category": "dinner",
+    "pricePerPerson": 450,
+    "dietaryTags": [
+      "halal"
+    ],
+    "hours": {
+      "open": "12:00",
+      "close": "23:00"
+    },
+    "coordinates": {
+      "lat": 27.176,
+      "lng": 78.01
+    },
+    "rating": 4.5,
+    "description": "Illustrative North Indian dining listing with halal-friendly choices."
+  },
+  {
+    "destination": "Chennai, India",
+    "name": "Marina Beach Morning Walk",
+    "category": "sightseeing",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "05:00",
+      "close": "20:00"
+    },
+    "coordinates": {
+      "lat": 13.05,
+      "lng": 80.2824
+    },
+    "rating": 4.7,
+    "description": "Long beachfront promenade best enjoyed during cooler morning hours."
+  },
+  {
+    "destination": "Chennai, India",
+    "name": "Kapaleeshwarar Temple Area Walk",
+    "category": "culture",
+    "pricePerPerson": 0,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "06:00",
+      "close": "12:00"
+    },
+    "coordinates": {
+      "lat": 13.0338,
+      "lng": 80.2697
+    },
+    "rating": 4.8,
+    "description": "Explore the temple surroundings and Mylapore neighbourhood respectfully."
+  },
+  {
+    "destination": "Chennai, India",
+    "name": "Madras Tiffin Room",
+    "category": "dinner",
+    "pricePerPerson": 280,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "hours": {
+      "open": "07:00",
+      "close": "22:00"
+    },
+    "coordinates": {
+      "lat": 13.0604,
+      "lng": 80.2496
+    },
+    "rating": 4.6,
+    "description": "South Indian tiffin favourites and vegetarian meals."
+  },
+  {
+    "destination": "Chennai, India",
+    "name": "Chennai Coastal Kitchen",
+    "category": "dinner",
+    "pricePerPerson": 520,
+    "dietaryTags": [
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "12:00",
+      "close": "22:30"
+    },
+    "coordinates": {
+      "lat": 13.0475,
+      "lng": 80.251
+    },
+    "rating": 4.5,
+    "description": "Coastal-inspired dishes; ask staff about ingredients and cross-contact."
+  },
+  {
+    "destination": "Chennai, India",
+    "name": "Government Museum Visit",
+    "category": "culture",
+    "pricePerPerson": 75,
+    "dietaryTags": [
+      "vegetarian",
+      "vegan",
+      "halal",
+      "gluten-free"
+    ],
+    "hours": {
+      "open": "09:30",
+      "close": "17:00"
+    },
+    "coordinates": {
+      "lat": 13.0694,
+      "lng": 80.2574
+    },
+    "rating": 4.6,
+    "description": "Museum visit with a defined daytime opening window; closed Fridays."
+  }
+]

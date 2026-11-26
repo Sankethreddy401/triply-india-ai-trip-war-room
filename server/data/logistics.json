@@ -1,0 +1,285 @@
+{
+  "Hyderabad, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Sunny",
+        "temperatureC": 27,
+        "rainChance": 5
+      },
+      {
+        "date": "2026-12-13",
+        "condition": "Partly cloudy",
+        "temperatureC": 26,
+        "rainChance": 10
+      }
+    ],
+    "transit": [
+      {
+        "name": "Hyderabad Metro day budget",
+        "type": "metro",
+        "estimatedCost": 120,
+        "currency": "INR",
+        "description": "Illustrative daily metro budget; verify current fare rules."
+      },
+      {
+        "name": "Airport cab estimate",
+        "type": "taxi",
+        "estimatedCost": 700,
+        "currency": "INR",
+        "description": "Illustrative airport transfer estimate, not a live quote."
+      },
+      {
+        "name": "City bus day budget",
+        "type": "bus",
+        "estimatedCost": 80,
+        "currency": "INR",
+        "description": "Illustrative local bus budget; check route and timetable."
+      }
+    ],
+    "notes": "India-first sample logistics authored for the demo. Weather and transport figures are illustrative, not live feeds."
+  },
+  "Delhi, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Cool and clear",
+        "temperatureC": 18,
+        "rainChance": 5
+      }
+    ],
+    "transit": [
+      {
+        "name": "Delhi Metro day budget",
+        "type": "metro",
+        "estimatedCost": 150,
+        "currency": "INR",
+        "description": "Illustrative day budget; confirm fare and card rules."
+      },
+      {
+        "name": "Airport transfer estimate",
+        "type": "taxi",
+        "estimatedCost": 900,
+        "currency": "INR",
+        "description": "Illustrative cab budget, not a quote."
+      }
+    ],
+    "notes": "Sample planning metadata; check live air quality, weather and transit notices."
+  },
+  "Jaipur, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Sunny",
+        "temperatureC": 23,
+        "rainChance": 0
+      }
+    ],
+    "transit": [
+      {
+        "name": "City auto-rickshaw budget",
+        "type": "taxi",
+        "estimatedCost": 350,
+        "currency": "INR",
+        "description": "Illustrative half-day local transport budget."
+      },
+      {
+        "name": "Airport transfer estimate",
+        "type": "taxi",
+        "estimatedCost": 600,
+        "currency": "INR",
+        "description": "Illustrative airport transfer budget."
+      }
+    ],
+    "notes": "Sample planning metadata; verify current entry timings, fares and local transport."
+  },
+  "Mumbai, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Warm and clear",
+        "temperatureC": 29,
+        "rainChance": 0
+      }
+    ],
+    "transit": [
+      {
+        "name": "Mumbai local and metro day budget",
+        "type": "transit",
+        "estimatedCost": 150,
+        "currency": "INR",
+        "description": "Illustrative daily public-transport budget."
+      },
+      {
+        "name": "Airport cab estimate",
+        "type": "taxi",
+        "estimatedCost": 850,
+        "currency": "INR",
+        "description": "Illustrative transfer budget, varies by traffic."
+      }
+    ],
+    "notes": "Sample planning metadata; check service updates and traffic before departure."
+  },
+  "Bengaluru, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Pleasant",
+        "temperatureC": 25,
+        "rainChance": 10
+      }
+    ],
+    "transit": [
+      {
+        "name": "Namma Metro day budget",
+        "type": "metro",
+        "estimatedCost": 120,
+        "currency": "INR",
+        "description": "Illustrative metro budget; confirm current fares."
+      },
+      {
+        "name": "Airport bus estimate",
+        "type": "bus",
+        "estimatedCost": 300,
+        "currency": "INR",
+        "description": "Illustrative airport bus fare budget."
+      }
+    ],
+    "notes": "Sample planning metadata; verify live weather, routes and service alerts."
+  },
+  "Goa, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Sunny",
+        "temperatureC": 30,
+        "rainChance": 0
+      }
+    ],
+    "transit": [
+      {
+        "name": "Scooter rental day budget",
+        "type": "rental",
+        "estimatedCost": 500,
+        "currency": "INR",
+        "description": "Illustrative local rental budget; licence and insurance requirements apply."
+      },
+      {
+        "name": "Airport taxi estimate",
+        "type": "taxi",
+        "estimatedCost": 1000,
+        "currency": "INR",
+        "description": "Illustrative transfer estimate."
+      }
+    ],
+    "notes": "Sample planning metadata; confirm seasonal access, local rules and operator inclusions."
+  },
+  "Kochi, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Partly cloudy",
+        "temperatureC": 29,
+        "rainChance": 15
+      }
+    ],
+    "transit": [
+      {
+        "name": "Kochi Metro day budget",
+        "type": "metro",
+        "estimatedCost": 100,
+        "currency": "INR",
+        "description": "Illustrative metro day budget."
+      },
+      {
+        "name": "Water metro / ferry budget",
+        "type": "ferry",
+        "estimatedCost": 100,
+        "currency": "INR",
+        "description": "Illustrative short-trip ferry budget; check current routes."
+      }
+    ],
+    "notes": "Sample planning metadata; verify live ferry routes, weather and operating hours."
+  },
+  "Varanasi, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Cool morning, clear day",
+        "temperatureC": 22,
+        "rainChance": 0
+      }
+    ],
+    "transit": [
+      {
+        "name": "E-rickshaw local budget",
+        "type": "taxi",
+        "estimatedCost": 250,
+        "currency": "INR",
+        "description": "Illustrative local transfer budget."
+      },
+      {
+        "name": "Airport transfer estimate",
+        "type": "taxi",
+        "estimatedCost": 650,
+        "currency": "INR",
+        "description": "Illustrative transfer estimate."
+      }
+    ],
+    "notes": "Sample planning metadata; account for pedestrian-only lanes and ceremony crowds."
+  },
+  "Agra, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Cool and clear",
+        "temperatureC": 21,
+        "rainChance": 0
+      }
+    ],
+    "transit": [
+      {
+        "name": "Local e-rickshaw budget",
+        "type": "taxi",
+        "estimatedCost": 250,
+        "currency": "INR",
+        "description": "Illustrative city transfer budget."
+      },
+      {
+        "name": "Railway station transfer",
+        "type": "taxi",
+        "estimatedCost": 300,
+        "currency": "INR",
+        "description": "Illustrative short transfer estimate."
+      }
+    ],
+    "notes": "Sample planning metadata; verify monument ticket rules and opening notices."
+  },
+  "Chennai, India": {
+    "weather": [
+      {
+        "date": "2026-12-12",
+        "condition": "Warm and breezy",
+        "temperatureC": 28,
+        "rainChance": 15
+      }
+    ],
+    "transit": [
+      {
+        "name": "Chennai Metro day budget",
+        "type": "metro",
+        "estimatedCost": 120,
+        "currency": "INR",
+        "description": "Illustrative public transport budget."
+      },
+      {
+        "name": "Airport transfer estimate",
+        "type": "taxi",
+        "estimatedCost": 550,
+        "currency": "INR",
+        "description": "Illustrative airport transfer budget."
+      }
+    ],
+    "notes": "Sample planning metadata; check live weather, traffic and metro service."
+  }
+}

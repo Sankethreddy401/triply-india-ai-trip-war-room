@@ -1,0 +1,12 @@
+const {splitBudget,filterCandidates,parseQuestion,rankHybrid,distanceKm}=require('./engine');
+const venue=(overrides={})=>({name:'Test Cafe',pricePerPerson:20,dietaryTags:['vegetarian','vegan'],hours:{open:'09:00',close:'22:00'},coordinates:{lat:17.385,lng:78.4867},rating:4.5,category:'food',...overrides});
+test('even split reconciles to exact cents',()=>{const x=splitBudget(100,['a','b','c']);expect(x.reduce((s,p)=>s+p.amount,0)).toBe(100);});
+test('weighted split reconciles to exact cents',()=>{const x=splitBudget(101,['a','b'],[1,2]);expect(x.reduce((s,p)=>s+p.amount,0)).toBe(101);expect(x[1].amount).toBeGreaterThan(x[0].amount);});
+test('budget and all dietary constraints are hard filters',()=>{const v=[venue(),venue({pricePerPerson:50}),venue({dietaryTags:['vegetarian']})];expect(filterCandidates(v,{budget:25,dietaryTags:['vegetarian','vegan']})).toHaveLength(1);});
+test('time slot must fit venue hours including buffer',()=>{expect(filterCandidates([venue()],{time:{start:'10:00',end:'11:00'},bufferMinutes:30})).toHaveLength(1);expect(filterCandidates([venue({hours:{open:'10:00',close:'11:00'}})],{time:{start:'10:00',end:'11:00'},bufferMinutes:30})).toHaveLength(0);});
+test('anchor radius is a hard constraint and missing coordinates are rejected',()=>{const close=venue();const far=venue({name:'Far',coordinates:{lat:40,lng:-8}});const noCoords=venue({coordinates:null});expect(filterCandidates([close,far,noCoords],{anchor:{lat:17.385,lng:78.4867},radiusKm:2})).toHaveLength(1);});
+test('question parser extracts budget, dietary and time hints',()=>{expect(parseQuestion('Find a vegetarian dinner near 5 PM under $25')).toEqual({budget:25,dietaryTags:['vegetarian'],time:{start:'17:00',end:'18:00'}});});
+test('rupee budget parser accepts Indian comma grouping',()=>{expect(parseQuestion('Find vegetarian food under ₹1,500')).toEqual({budget:1500,dietaryTags:['vegetarian'],time:undefined});});
+test('hybrid ranker favors categories with own and group interactions',()=>{const venues=[venue({category:'food'}),venue({name:'Museum',category:'culture'})];const ranked=rankHybrid(venues,[{category:'culture'}],[{category:'culture'}]);expect(ranked[0].category).toBe('culture');});
+test('distance calculation is finite for valid coordinates',()=>{expect(distanceKm({lat:17.385,lng:78.4867},{lat:17.395,lng:78.4867})).toBeGreaterThan(0);});
+test('invalid budget split is rejected',()=>{expect(()=>splitBudget(10,[],[])).toThrow();});

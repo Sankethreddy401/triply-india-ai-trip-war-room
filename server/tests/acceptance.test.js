@@ -1,0 +1,5 @@
+const {splitBudget,filterCandidates,parseQuestion}=require('../services/engine');
+const valid={pricePerPerson:18,dietaryTags:['vegetarian','halal'],hours:{open:'08:00',close:'23:00'},coordinates:{lat:17.385,lng:78.4867},rating:4.6};
+test.each(Array.from({length:20},(_,i)=>i))('constraint compliance simulation %i',i=>{const budget=18+i;const result=filterCandidates([valid,{...valid,pricePerPerson:budget+1},{...valid,dietaryTags:['vegan']}],{budget,dietaryTags:['vegetarian','halal'],time:{start:'12:00',end:'13:00'},anchor:{lat:17.385,lng:78.4867}});expect(result.every(v=>v.pricePerPerson<=budget&&['vegetarian','halal'].every(t=>v.dietaryTags.includes(t))&&v.hours.open<='11:30'&&v.hours.close>='13:30')).toBe(true);});
+test('group split always reconciles exactly for a non-round amount',()=>{const parts=splitBudget(999.99,['A','B','C','D'],[1,2,2,3]);expect(parts.reduce((a,b)=>a+b.amount,0)).toBe(999.99);});
+test('unsupported question does not fabricate parsed constraints',()=>{expect(parseQuestion('Find a quiet place for tomorrow')).toEqual({budget:undefined,dietaryTags:[],time:undefined});});
